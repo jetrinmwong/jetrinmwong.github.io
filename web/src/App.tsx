@@ -56,7 +56,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "alt": "Michael bouldering on an indoor climbing wall",
       "text": "To me, bouldering is similar to strategy. You need to carefully plan each step and find creative ways to solve problems."
     },
-    {"title": "Personal thoughts", "img": "", "alt": "", "text": "I’ve always believed good brands become part of people’s lifestyles. Now that we lean on technology and AI for even the most mundane tasks, those lifestyles run through AI too. The brands that win will be the ones that show up there, which is why I think GEO (generative engine optimization) will be one of the most important skills in marketing."}
+    {"title": "Personal thoughts", "img": "", "alt": "", "text": "I’ve always believed good brands become an integral part of consumers’ lifestyles. Now that consumer behavior is shifting and we rely on AI for even the most mundane tasks, brands need to show up there too. That’s why I think GEO (generative engine optimization) will be the next skill every marketer will need."}
   ],
   "th": [
     {
@@ -65,7 +65,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "alt": "Michael กำลังปีนผนังโบลเดอริ่งในร่ม",
       "text": "สำหรับผม โบลเดอริ่งก็เหมือนการวางกลยุทธ์ ต้องวางแผนทุกก้าวอย่างรอบคอบ และหาวิธีแก้ปัญหาอย่างสร้างสรรค์"
     },
-    {"title": "ความคิดส่วนตัว", "img": "", "alt": "", "text": "ผมเชื่อมาตลอดว่าแบรนด์ที่ดีจะกลายเป็นส่วนหนึ่งของไลฟ์สไตล์ผู้บริโภค ทุกวันนี้เราพึ่งพาเทคโนโลยีและ AI แม้แต่กับเรื่องเล็ก ๆ ในชีวิตประจำวัน ไลฟ์สไตล์ของเราจึงผ่าน AI ด้วย แบรนด์ที่ชนะคือแบรนด์ที่ปรากฏอยู่ตรงนั้น ผมจึงคิดว่า GEO (Generative Engine Optimization) จะเป็นหนึ่งในทักษะที่สำคัญที่สุดของการตลาด"}
+    {"title": "ความคิดส่วนตัว", "img": "", "alt": "", "text": "ผมเชื่อมาตลอดว่าแบรนด์ที่ดีจะกลายเป็นส่วนสำคัญในไลฟ์สไตล์ของผู้บริโภค ตอนนี้พฤติกรรมผู้บริโภคกำลังเปลี่ยนไป เราพึ่งพา AI แม้แต่กับเรื่องเล็ก ๆ ในชีวิตประจำวัน แบรนด์จึงต้องปรากฏอยู่ตรงนั้นด้วย ผมจึงคิดว่า GEO (Generative Engine Optimization) จะเป็นทักษะต่อไปที่นักการตลาดทุกคนต้องมี"}
   ],
   "zh": [
     {
@@ -74,7 +74,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "alt": "Michael 在室內攀石牆上抱石",
       "text": "對我來說，抱石和策略很相似：你需要仔細計劃每一步，並找出有創意的方法去解決問題。"
     },
-    {"title": "個人想法", "img": "", "alt": "", "text": "我一直相信，好的品牌會融入消費者的生活方式。如今我們連最瑣碎的小事都依賴科技和 AI，生活方式自然也離不開 AI。能勝出的品牌，就是那些在 AI 平台上也能被看見的品牌，所以我認為 GEO（生成式引擎優化）將會是行銷中最重要的技能之一。"}
+    {"title": "個人想法", "img": "", "alt": "", "text": "我一直相信，好的品牌會成為消費者生活方式中不可或缺的一部分。如今消費者行為正在轉變，我們連最瑣碎的小事都依賴 AI，品牌也必須出現在那裡。所以我認為 GEO（生成式引擎優化）將會是每個行銷人下一個必備的技能。"}
   ]
 }
 
