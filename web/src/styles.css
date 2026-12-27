@@ -1584,3 +1584,8 @@ canvas {
 .interest-text{display:flex;align-items:center}
 .interest-text figcaption{padding:28px 26px;font-size:16px;line-height:1.65}
 .interest-text figcaption b{font-family:'Mansalva','Mali','LXGW WenKai TC',cursive;font-weight:400;font-size:28px;margin-bottom:12px}
+/* brands: groups side by side so every brand fits in one card */
+.wk-groups{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 clamp(20px,3vw,48px)}
+.wk-groups .wk-sub{margin-top:0}
+.wk-groups .wk-line-static{padding:clamp(10px,1.6vh,18px) 0}
+@media (max-width:760px){.wk-groups{grid-template-columns:1fr 1fr;gap:clamp(16px,3vh,28px) 20px}}

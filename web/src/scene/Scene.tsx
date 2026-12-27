@@ -135,13 +135,13 @@ function Man2({
 
   const eye = {
     enabled: true,
-    gain: 3,
+    gain: 1.3,
     maxYaw: 15,
     maxPitch: 8,
     invertX: false,
     invertY: false,
     smooth: 0.44,
-    crossEye: 45,
+    crossEye: 12,
     crossRadius: 0.25,
   }
 
@@ -166,6 +166,8 @@ function Man2({
       if (o.name === 'focus-start' || o.name === 'focus-0') startPoint = o
       if (o.name === 'focus-works') focusNode = o
       if (POINTS.includes(o.name)) pmap[o.name] = o
+      // the eye cut leaves a seam: render the skin's inside too, so no see-through gap
+      if (o.isMesh && /tripo/i.test(o.material?.name || '')) o.material.side = THREE.DoubleSide
       if (/eye/i.test(o.name)) {
         // 平滑着色：重算平滑顶点法线 + 关闭 flatShading
         if (o.isMesh) {

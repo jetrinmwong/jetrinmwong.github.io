@@ -85,8 +85,9 @@ function SectionWorks({
         </ul>
       )}
 
-      {section.groups &&
-        section.groups.map((g, gi) => (
+      {section.groups && (
+        <div className="wk-groups">
+        {section.groups.map((g, gi) => (
           <div key={gi} className="wk-sub">
             <div className="wk-sub-head">{g.heading}</div>
             <ul className="wk-list">
@@ -98,6 +99,8 @@ function SectionWorks({
             </ul>
           </div>
         ))}
+        </div>
+      )}
 
       {(section.awards || section.footer) && (
         <div className="wk-foot">
