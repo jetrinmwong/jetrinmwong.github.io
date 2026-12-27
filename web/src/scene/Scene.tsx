@@ -134,7 +134,7 @@ function Man2({
   }
 
   const eye = {
-    enabled: true,
+    enabled: false, // scanned face has painted eyes: rotating them smears the eyelids
     gain: 1.3,
     maxYaw: 15,
     maxPitch: 8,
