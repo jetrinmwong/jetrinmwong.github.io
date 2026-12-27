@@ -29,9 +29,9 @@ const RESUME: Record<Lang, { title: string; entries: ResumeEntry[] }> = {
   en: {
     title: "Résumé",
     entries: [
-      { period: "2020 – 2024", place: "University of Illinois Chicago · Chicago", role: "BSc Psychology", points: ["Research Study Assistant · analysed data from a 350-participant study", "Also: student org board member (content & social) / campus operations attendant"] },
-      { period: "2021", place: "Leo Burnett · Hong Kong", role: "Strategic Planning Intern", points: ["Key clients: AXA", "Work: competitor analysis across 5 brands / primary quantitative study / consumer insight"] },
-      { period: "2025 – 2026", place: "Chulalongkorn University · Bangkok", role: "MA Strategic Communication Management", points: ["Thesis: what drives Thai consumers to buy functional drinks", "Work: consumer behaviour research / statistical analysis"], doc: { label: "Read my thesis (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Thesis.pdf` } },
+      { period: "2020 – 2024", place: "University of Illinois Chicago · Chicago", role: "BSc Psychology", points: ["Research Study Assistant · analyzed data from a 350-participant study", "Also: student org board member (content & social) / campus operations attendant"] },
+      { period: "2021", place: "Leo Burnett · Hong Kong", role: "Strategic Planning Intern", points: ["Key client: AXA", "Work: competitor analysis / primary quantitative study / consumer insight"] },
+      { period: "2025 – 2026", place: "Chulalongkorn University · Bangkok", role: "MA Strategic Communication Management", points: ["Independent study: what drives Thai consumers to buy functional beverages", "Work: consumer behavior research / statistical analysis"], doc: { label: "Read my independent study (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
       { period: "2026", place: "BBDO · Bangkok", role: "Strategic Planning Intern", points: ["Key clients: Suntory PepsiCo / Honda / Bangkok Bank", "Work: focus groups / social listening / competitor analysis / pitch strategy"] },
     ],
   },
@@ -39,8 +39,8 @@ const RESUME: Record<Lang, { title: string; entries: ResumeEntry[] }> = {
     title: "ประวัติ",
     entries: [
       { period: "2020 – 2024", place: "University of Illinois Chicago · ชิคาโก", role: "ปริญญาตรี จิตวิทยา", points: ["ผู้ช่วยวิจัย · วิเคราะห์ข้อมูลงานวิจัยที่มีผู้เข้าร่วม 350 คน", "นอกจากนี้: กรรมการชมรมนักศึกษา (คอนเทนต์และโซเชียล) / เจ้าหน้าที่ฝ่ายปฏิบัติการในมหาวิทยาลัย"] },
-      { period: "2021", place: "Leo Burnett · ฮ่องกง", role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: AXA", "งาน: วิเคราะห์คู่แข่ง 5 แบรนด์ / วิจัยเชิงปริมาณ / อินไซต์ผู้บริโภค"] },
-      { period: "2025 – 2026", place: "จุฬาลงกรณ์มหาวิทยาลัย · กรุงเทพฯ", role: "ปริญญาโท การจัดการการสื่อสารเชิงกลยุทธ์", points: ["วิทยานิพนธ์: อะไรทำให้ผู้บริโภคไทยซื้อเครื่องดื่มฟังก์ชัน", "งาน: วิจัยพฤติกรรมผู้บริโภค / การวิเคราะห์ทางสถิติ"], doc: { label: "อ่านวิทยานิพนธ์ (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Thesis.pdf` } },
+      { period: "2021", place: "Leo Burnett · ฮ่องกง", role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: AXA", "งาน: วิเคราะห์คู่แข่ง / วิจัยเชิงปริมาณ / อินไซต์ผู้บริโภค"] },
+      { period: "2025 – 2026", place: "จุฬาลงกรณ์มหาวิทยาลัย · กรุงเทพฯ", role: "ปริญญาโท การจัดการการสื่อสารเชิงกลยุทธ์", points: ["สารนิพนธ์: อะไรทำให้ผู้บริโภคไทยซื้อเครื่องดื่มฟังก์ชัน", "งาน: วิจัยพฤติกรรมผู้บริโภค / การวิเคราะห์ทางสถิติ"], doc: { label: "อ่านสารนิพนธ์ (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
       { period: "2026", place: "BBDO · กรุงเทพฯ", role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: Suntory PepsiCo / Honda / Bangkok Bank", "งาน: โฟกัสกรุ๊ป / Social Listening / วิเคราะห์คู่แข่ง / กลยุทธ์สำหรับงานพิตช์"] },
     ],
   },
@@ -48,8 +48,8 @@ const RESUME: Record<Lang, { title: string; entries: ResumeEntry[] }> = {
     title: "履歷",
     entries: [
       { period: "2020 – 2024", place: "University of Illinois Chicago · 芝加哥", role: "心理學學士", points: ["研究助理 · 分析 350 名參與者的研究數據", "另外：學生組織理事（內容及社交媒體）／校園營運助理"] },
-      { period: "2021", place: "Leo Burnett · 香港", role: "策略企劃實習生", points: ["主要客戶：AXA", "工作：分析 5 個品牌的競爭格局／定量研究／消費者洞察"] },
-      { period: "2025 – 2026", place: "朱拉隆功大學 · 曼谷", role: "策略傳播管理碩士", points: ["論文：是甚麼驅使泰國消費者購買功能性飲品", "工作：消費者行為研究／統計分析"], doc: { label: "閱讀論文 (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Thesis.pdf` } },
+      { period: "2021", place: "Leo Burnett · 香港", role: "策略企劃實習生", points: ["主要客戶：AXA", "工作：競爭對手分析／定量研究／消費者洞察"] },
+      { period: "2025 – 2026", place: "朱拉隆功大學 · 曼谷", role: "策略傳播管理碩士", points: ["獨立研究：是甚麼驅使泰國消費者購買功能性飲品", "工作：消費者行為研究／統計分析"], doc: { label: "閱讀獨立研究 (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
       { period: "2026", place: "BBDO · 曼谷", role: "策略企劃實習生", points: ["主要客戶：Suntory PepsiCo／Honda／Bangkok Bank", "工作：焦點小組／社交聆聽／競爭對手分析／比稿策略"] },
     ],
   },

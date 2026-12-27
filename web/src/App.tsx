@@ -27,7 +27,7 @@ const COPY: Record<Lang, { title: string; paragraphs: string[] }> = {
     "title": "About Michael",
     "paragraphs": [
       "Born in Thailand, raised in Hong Kong, but my passport says I'm American.",
-      "Cultural identity crisis aside, I'm a strategic thinker with a background in psychology who enjoys understanding what makes people tick, and using data to find creative ways to change behaviour."
+      "Cultural identity crisis aside, I'm a strategic thinker with a background in psychology who enjoys understanding what makes people tick, and using data to find creative ways to change behavior."
     ]
   },
   "th": {
@@ -55,7 +55,8 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "img": "images/climbing.jpg",
       "alt": "Michael bouldering on an indoor climbing wall",
       "text": "To me, bouldering is similar to strategy. You need to carefully plan each step and find creative ways to solve problems."
-    }
+    },
+    {"title": "Personal thoughts", "img": "", "alt": "", "text": "I’ve always believed good brands become part of people’s lifestyles. Now that we lean on technology and AI for even the most mundane tasks, those lifestyles run through AI too. The brands that win will be the ones that show up there, which is why I think GEO (generative engine optimization) will be one of the most important skills in marketing."}
   ],
   "th": [
     {
@@ -63,7 +64,8 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "img": "images/climbing.jpg",
       "alt": "Michael กำลังปีนผนังโบลเดอริ่งในร่ม",
       "text": "สำหรับผม โบลเดอริ่งก็เหมือนการวางกลยุทธ์ ต้องวางแผนทุกก้าวอย่างรอบคอบ และหาวิธีแก้ปัญหาอย่างสร้างสรรค์"
-    }
+    },
+    {"title": "ความคิดส่วนตัว", "img": "", "alt": "", "text": "ผมเชื่อมาตลอดว่าแบรนด์ที่ดีจะกลายเป็นส่วนหนึ่งของไลฟ์สไตล์ผู้บริโภค ทุกวันนี้เราพึ่งพาเทคโนโลยีและ AI แม้แต่กับเรื่องเล็ก ๆ ในชีวิตประจำวัน ไลฟ์สไตล์ของเราจึงผ่าน AI ด้วย แบรนด์ที่ชนะคือแบรนด์ที่ปรากฏอยู่ตรงนั้น ผมจึงคิดว่า GEO (Generative Engine Optimization) จะเป็นหนึ่งในทักษะที่สำคัญที่สุดของการตลาด"}
   ],
   "zh": [
     {
@@ -71,7 +73,8 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "img": "images/climbing.jpg",
       "alt": "Michael 在室內攀石牆上抱石",
       "text": "對我來說，抱石和策略很相似：你需要仔細計劃每一步，並找出有創意的方法去解決問題。"
-    }
+    },
+    {"title": "個人想法", "img": "", "alt": "", "text": "我一直相信，好的品牌會融入消費者的生活方式。如今我們連最瑣碎的小事都依賴科技和 AI，生活方式自然也離不開 AI。能勝出的品牌，就是那些在 AI 平台上也能被看見的品牌，所以我認為 GEO（生成式引擎優化）將會是行銷中最重要的技能之一。"}
   ]
 }
 
@@ -244,8 +247,8 @@ export default function App() {
           <h3 className="off-title">{UI[lang].offClock}</h3>
           <div className="interests">
             {INTERESTS[lang].map((it) => (
-              <figure className="interest" key={it.title}>
-                <img src={`${import.meta.env.BASE_URL}${it.img}`} alt={it.alt} loading="lazy" />
+              <figure className={it.img ? 'interest' : 'interest interest-text'} key={it.title}>
+                {it.img && <img src={`${import.meta.env.BASE_URL}${it.img}`} alt={it.alt} loading="lazy" />}
                 <figcaption><b>{it.title}</b>{it.text}</figcaption>
               </figure>
             ))}

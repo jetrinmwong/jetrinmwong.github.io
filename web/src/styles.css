@@ -1580,3 +1580,7 @@ canvas {
 
 .tl-doc{display:inline-block;margin-top:14px;color:#ffd9b3;font-weight:600;text-decoration:underline;text-underline-offset:5px;pointer-events:auto}
 .tl-doc:hover{color:#fff}
+
+.interest-text{display:flex;align-items:center}
+.interest-text figcaption{padding:28px 26px;font-size:16px;line-height:1.65}
+.interest-text figcaption b{font-family:'Mansalva','Mali','LXGW WenKai TC',cursive;font-weight:400;font-size:28px;margin-bottom:12px}

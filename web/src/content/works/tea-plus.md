@@ -8,7 +8,7 @@ tags: [Launch strategy, Campaign activation, Market research, Competitor analysi
 
 ## Problem
 
-Tea+ needed to launch new flavours in the RTD fruit tea category, but every competitor was making the same claim to Japanese authenticity, leaving consumers with no reason to believe any of them.
+Tea+ needed to launch new flavors in the RTD fruit tea category, but every competitor was making the same claim to Japanese authenticity, leaving consumers with no reason to believe any of them.
 
 ## Insight
 
@@ -24,9 +24,9 @@ Rather than trying to out-claim competitors on authenticity, we positioned Tea+ 
 
 ## What came to life
 
-Tea+ brought the launch to life through a series of high-impact touchpoints designed to build excitement, encourage trial, and make the new flavours feel culturally relevant.
+Tea+ brought the launch to life through a series of high-impact touchpoints designed to build excitement, encourage trial, and make the new flavors feel culturally relevant.
 
-Teaser and launch events created anticipation, while pop-up sampling gave consumers an easy, low-commitment way to experience the new flavours firsthand. OOH and DOOH extended the campaign at scale, with the Tea+ mascots integrated across the new flavour launches to make the brand distinct from its competitors.
+Teaser and launch events created anticipation, while pop-up sampling gave consumers an easy, low-commitment way to experience the new flavors firsthand. OOH and DOOH extended the campaign at scale, with the Tea+ mascots integrated across the new flavor launches to make the brand distinct from its competitors.
 
 ![Tea+ launch visuals](works/tea-plus/life-1.jpg)
 
