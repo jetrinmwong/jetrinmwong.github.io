@@ -68,7 +68,7 @@ function GradientBackground() {
 // 所有光源（HDRI 环境 + 半球 + 主/补方向光）
 function Lights() {
   const c = {
-    envIntensity: 0.85,
+    envIntensity: 0.6,
     hemiIntensity: 1.15,
     hemiSky: '#ffffff',
     hemiGround: '#404040',
@@ -85,7 +85,7 @@ function Lights() {
       <Env
         intensity={c.envIntensity}
         rotationX={0}
-        rotationY={0}
+        rotationY={60}
         rotationZ={0}
         asBackground={false}
         bgIntensity={0.4}
