@@ -54,7 +54,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "title": "Bouldering",
       "img": "images/climbing.jpg",
       "alt": "Michael bouldering on an indoor climbing wall",
-      "text": "To me, bouldering is strategy you can feel. You read the whole wall before the first move, plan every step, and when the obvious route fails, you find a creative one."
+      "text": "To me, bouldering is similar to strategy. You need to carefully plan each step and find creative ways to solve problems."
     }
   ],
   "th": [
@@ -62,7 +62,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "title": "โบลเดอริ่ง",
       "img": "images/climbing.jpg",
       "alt": "Michael กำลังปีนผนังโบลเดอริ่งในร่ม",
-      "text": "สำหรับผม โบลเดอริ่งคือกลยุทธ์ที่สัมผัสได้ ต้องอ่านทั้งกำแพงก่อนก้าวแรก วางแผนทุกก้าว และเมื่อเส้นทางที่ดูง่ายใช้ไม่ได้ ก็ต้องหาทางที่สร้างสรรค์กว่า"
+      "text": "สำหรับผม โบลเดอริ่งก็เหมือนการวางกลยุทธ์ ต้องวางแผนทุกก้าวอย่างรอบคอบ และหาวิธีแก้ปัญหาอย่างสร้างสรรค์"
     }
   ],
   "zh": [
@@ -70,7 +70,7 @@ const INTERESTS: Record<Lang, { title: string; img: string; alt: string; text: s
       "title": "抱石",
       "img": "images/climbing.jpg",
       "alt": "Michael 在室內攀石牆上抱石",
-      "text": "對我來說，抱石是一種摸得到的策略。出手前先讀懂整面牆，計劃好每一步；當最明顯的路線行不通時，就要找出更有創意的方法。"
+      "text": "對我來說，抱石和策略很相似：你需要仔細計劃每一步，並找出有創意的方法去解決問題。"
     }
   ]
 }
