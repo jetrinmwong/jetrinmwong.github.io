@@ -142,15 +142,39 @@ function WorkDetail({
   const panelRef = useRef<HTMLDivElement>(null)
   // Jump to the section the visitor picked (e.g. "What came to life")
   useEffect(() => {
-    if (item.anchor === undefined) return
-    const t = window.setTimeout(() => {
-      const panel = panelRef.current
-      if (!panel) return
-      const h = panel.querySelectorAll('.wk-md h2')[item.anchor!]
-      if (h) panel.scrollTo({ top: h.getBoundingClientRect().top - panel.getBoundingClientRect().top + panel.scrollTop - 24, behavior: 'smooth' })
-    }, 480)
-    return () => window.clearTimeout(t)
-  }, [item.anchor])
+    if (item.anchor === undefined) { panelRef.current?.scrollTo({ top: 0 }); return }
+    // Images above the section load after we scroll and push it down, so wait for them,
+    // then keep the heading lined up until layout settles (or the reader scrolls).
+    let done = false
+    const panel = panelRef.current
+    if (!panel) return
+    const target = () => panel.querySelectorAll('.wk-md h2')[item.anchor!] as HTMLElement | undefined
+    const align = (behavior: ScrollBehavior) => {
+      const h = target()
+      if (h) panel.scrollTo({ top: h.getBoundingClientRect().top - panel.getBoundingClientRect().top + panel.scrollTop - 24, behavior })
+    }
+    const stop = () => { done = true }
+    panel.addEventListener('wheel', stop, { passive: true })
+    panel.addEventListener('touchmove', stop, { passive: true })
+    const start = window.setTimeout(() => {
+      const h = target()
+      const imgs = [...panel.querySelectorAll('img')].filter(
+        (i) => !h || (i.compareDocumentPosition(h) & Node.DOCUMENT_POSITION_FOLLOWING),
+      ) as HTMLImageElement[]
+      imgs.forEach((i) => { i.loading = 'eager' })
+      const loaded = Promise.all(imgs.map((i) => (i.complete ? null : new Promise((r) => {
+        i.addEventListener('load', r, { once: true }); i.addEventListener('error', r, { once: true })
+      }))))
+      Promise.race([loaded, new Promise((r) => setTimeout(r, 2500))]).then(() => { if (!done) align('smooth') })
+    }, 450)
+    const ro = new ResizeObserver(() => { if (!done) align('auto') })
+    const md = panel.querySelector('.wk-md'); if (md) ro.observe(md)
+    const end = window.setTimeout(stop, 4000)
+    return () => {
+      done = true; window.clearTimeout(start); window.clearTimeout(end); ro.disconnect()
+      panel.removeEventListener('wheel', stop); panel.removeEventListener('touchmove', stop)
+    }
+  }, [item])
 
   return (
     <>
@@ -312,7 +336,7 @@ export default function Works({ lang, innerRef }: { lang: Lang; innerRef: Ref<HT
         {active && (
           <WorkDetail
             lang={lang}
-            key={active.slug || active.name}
+            key={`${active.slug}-${active.name}`}
             item={active}
             data={data}
             onClose={() => setActive(null)}
