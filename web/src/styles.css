@@ -1589,3 +1589,14 @@ canvas {
 .wk-groups .wk-sub{margin-top:0}
 .wk-groups .wk-line-static{padding:clamp(10px,1.6vh,18px) 0}
 @media (max-width:760px){.wk-groups{grid-template-columns:1fr 1fr;gap:clamp(16px,3vh,28px) 20px}}
+/* brighter scroll cue + name: read clearly against the light blue sky */
+.scroll-cue { color: #fff; font-size: 11px; text-shadow: 0 1px 8px rgba(20,32,44,0.45); }
+.scroll-cue-track { background: linear-gradient(rgba(255,255,255,0.75), rgba(255,255,255,0.1)); }
+.hero-meta { color: rgba(255,255,255,0.82); text-shadow: 0 1px 8px rgba(20,32,44,0.4); }
+.hero-meta .hm-name { color: #fff; font-size: 1.25em; font-weight: 500; }
+.hero-meta.hm-right { color: #fff; }
+.scroll-cue { font-size: 12px; font-weight: 600; }
+.scroll-cue-label { animation-name: cueLabelPulseBright; }
+@keyframes cueLabelPulseBright { 0%,100% { opacity: 0.85 } 50% { opacity: 1 } }
+.hero-meta.hm-right { font-size: clamp(10px, 1vw, 12px); font-weight: 600; }
+.hero-meta.hm-tl > span:not(.hm-name) { color: #fff; font-weight: 500; }
