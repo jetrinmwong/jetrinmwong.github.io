@@ -1600,3 +1600,5 @@ canvas {
 @keyframes cueLabelPulseBright { 0%,100% { opacity: 0.85 } 50% { opacity: 1 } }
 .hero-meta.hm-right { font-size: clamp(10px, 1vw, 12px); font-weight: 600; }
 .hero-meta.hm-tl > span:not(.hm-name) { color: #fff; font-weight: 500; }
+/* agency logos sit on a white chip so their own colours read correctly */
+.tl-logo-chip { background: #fff; padding: 3px; overflow: hidden; }
