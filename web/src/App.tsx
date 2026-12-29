@@ -243,7 +243,7 @@ export default function App() {
             <img src={`${import.meta.env.BASE_URL}images/me-neon.jpg`} alt="Michael at night in front of a neon hot dog sign" loading="lazy" />
           </figure>
           <p className="contact-mail">wongjetrinmichael@gmail.com</p>
-          <p className="contact-links"><a href="mailto:wongjetrinmichael@gmail.com">{UI[lang].email}</a> · <a href="https://www.linkedin.com/in/jetrin-michael-wong/" target="_blank" rel="noopener noreferrer">LinkedIn</a></p>
+          <p className="contact-links"><a href="mailto:wongjetrinmichael@gmail.com">{UI[lang].email}</a> · <a href="https://www.linkedin.com/in/jetrin-michael-wong/" target="_blank" rel="noopener noreferrer">LinkedIn</a> · <a href={`${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Resume.pdf`} target="_blank" rel="noopener">{UI[lang].resume}</a></p>
           <h3 className="off-title">{UI[lang].offClock}</h3>
           <div className="interests">
             {INTERESTS[lang].map((it) => (

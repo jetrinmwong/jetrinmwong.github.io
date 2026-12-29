@@ -15,6 +15,7 @@ export const UI: Record<
     based: string
     connect: string
     email: string
+    resume: string
     offClock: string
     switchLabel: string
   }
@@ -25,6 +26,7 @@ export const UI: Record<
     based: 'Bangkok-based · Chicago-bound',
     connect: "Let's connect.",
     email: 'Email',
+    resume: 'Résumé (PDF)',
     offClock: 'Off the clock',
     switchLabel: 'Language',
   },
@@ -34,6 +36,7 @@ export const UI: Record<
     based: 'อยู่กรุงเทพฯ · กำลังย้ายไปชิคาโก',
     connect: 'มาคุยกัน',
     email: 'อีเมล',
+    resume: 'เรซูเม่ (PDF)',
     offClock: 'นอกเวลางาน',
     switchLabel: 'ภาษา',
   },
@@ -43,6 +46,7 @@ export const UI: Record<
     based: '現居曼谷 · 即將前往芝加哥',
     connect: '保持聯繫',
     email: '電郵',
+    resume: '履歷 (PDF)',
     offClock: '工作以外',
     switchLabel: '語言',
   },

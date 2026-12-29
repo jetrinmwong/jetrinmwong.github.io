@@ -17,6 +17,7 @@ interface ResumeGroup {
   links?: { id: string; label: string; href: string }[]
 }
 interface ResumeEntry {
+  kind?: 'edu' | 'work'
   doc?: { label: string; href: string }
   period: string
   place: string
@@ -30,32 +31,38 @@ const UIC = { src: `${import.meta.env.BASE_URL}images/logos/uic.png`, alt: 'Univ
 const CHULA = { src: `${import.meta.env.BASE_URL}images/logos/chula.png`, alt: 'Chulalongkorn University' }
 const BBDO = { src: `${import.meta.env.BASE_URL}images/logos/bbdo.png`, alt: 'BBDO' }
 
+const KIND: Record<Lang, Record<'edu' | 'work', string>> = {
+  en: { edu: 'Education', work: 'Experience' },
+  th: { edu: 'การศึกษา', work: 'ประสบการณ์' },
+  zh: { edu: '學歷', work: '工作經歷' },
+}
+
 const RESUME: Record<Lang, { title: string; entries: ResumeEntry[] }> = {
   en: {
     title: "Résumé",
     entries: [
-      { period: "2020 – 2024", place: "University of Illinois Chicago · Chicago", logo: UIC, role: "BSc Psychology", points: ["Research Study Assistant · analyzed data from a 350-participant study", "Also: student org board member (content & social) / campus operations attendant"] },
-      { period: "2021", place: "Leo Burnett · Hong Kong", logo: LEO, role: "Strategic Planning Intern", points: ["Key client: AXA", "Work: competitor analysis / primary quantitative study / consumer insight"] },
-      { period: "2025 – 2026", place: "Chulalongkorn University · Bangkok", logo: CHULA, role: "MA Strategic Communication Management", points: ["Independent study: what drives Thai consumers to buy functional beverages", "Work: consumer behavior research / statistical analysis"], doc: { label: "Read my independent study (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
-      { period: "2026", place: "BBDO · Bangkok", logo: BBDO, role: "Strategic Planning Intern", points: ["Key clients: Suntory PepsiCo / Honda / Bangkok Bank", "Work: focus groups / social listening / competitor analysis / pitch strategy"] },
+      { period: "2020 – 2024", kind: 'edu', place: "University of Illinois Chicago · Chicago", logo: UIC, role: "BSc Psychology", points: ["Research Study Assistant · analyzed data from a 350-participant study", "Also: student org board member (content & social) / campus operations attendant"] },
+      { period: "2021", kind: 'work', place: "Leo Burnett · Hong Kong", logo: LEO, role: "Strategic Planning Intern", points: ["Key client: AXA", "Work: competitor analysis / primary quantitative study / consumer insight"] },
+      { period: "2025 – 2026", kind: 'edu', place: "Chulalongkorn University · Bangkok", logo: CHULA, role: "MA Strategic Communication Management", points: ["Independent study: what drives Thai consumers to buy functional beverages", "Work: consumer behavior research / statistical analysis"], doc: { label: "Read my independent study (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
+      { period: "2026", kind: 'work', place: "BBDO · Bangkok", logo: BBDO, role: "Strategic Planning Intern", points: ["Key clients: Suntory PepsiCo / Honda / Bangkok Bank", "Work: focus groups / social listening / competitor analysis / pitch strategy"] },
     ],
   },
   th: {
     title: "ประวัติ",
     entries: [
-      { period: "2020 – 2024", place: "University of Illinois Chicago · ชิคาโก", logo: UIC, role: "ปริญญาตรี จิตวิทยา", points: ["ผู้ช่วยวิจัย · วิเคราะห์ข้อมูลงานวิจัยที่มีผู้เข้าร่วม 350 คน", "นอกจากนี้: กรรมการชมรมนักศึกษา (คอนเทนต์และโซเชียล) / เจ้าหน้าที่ฝ่ายปฏิบัติการในมหาวิทยาลัย"] },
-      { period: "2021", place: "Leo Burnett · ฮ่องกง", logo: LEO, role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: AXA", "งาน: วิเคราะห์คู่แข่ง / วิจัยเชิงปริมาณ / อินไซต์ผู้บริโภค"] },
-      { period: "2025 – 2026", place: "จุฬาลงกรณ์มหาวิทยาลัย · กรุงเทพฯ", logo: CHULA, role: "ปริญญาโท การจัดการการสื่อสารเชิงกลยุทธ์", points: ["สารนิพนธ์: อะไรทำให้ผู้บริโภคไทยซื้อเครื่องดื่มฟังก์ชัน", "งาน: วิจัยพฤติกรรมผู้บริโภค / การวิเคราะห์ทางสถิติ"], doc: { label: "อ่านสารนิพนธ์ (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
-      { period: "2026", place: "BBDO · กรุงเทพฯ", logo: BBDO, role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: Suntory PepsiCo / Honda / Bangkok Bank", "งาน: โฟกัสกรุ๊ป / Social Listening / วิเคราะห์คู่แข่ง / กลยุทธ์สำหรับงานพิตช์"] },
+      { period: "2020 – 2024", kind: 'edu', place: "University of Illinois Chicago · ชิคาโก", logo: UIC, role: "ปริญญาตรี จิตวิทยา", points: ["ผู้ช่วยวิจัย · วิเคราะห์ข้อมูลงานวิจัยที่มีผู้เข้าร่วม 350 คน", "นอกจากนี้: กรรมการชมรมนักศึกษา (คอนเทนต์และโซเชียล) / เจ้าหน้าที่ฝ่ายปฏิบัติการในมหาวิทยาลัย"] },
+      { period: "2021", kind: 'work', place: "Leo Burnett · ฮ่องกง", logo: LEO, role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: AXA", "งาน: วิเคราะห์คู่แข่ง / วิจัยเชิงปริมาณ / อินไซต์ผู้บริโภค"] },
+      { period: "2025 – 2026", kind: 'edu', place: "จุฬาลงกรณ์มหาวิทยาลัย · กรุงเทพฯ", logo: CHULA, role: "ปริญญาโท การจัดการการสื่อสารเชิงกลยุทธ์", points: ["สารนิพนธ์: อะไรทำให้ผู้บริโภคไทยซื้อเครื่องดื่มฟังก์ชัน", "งาน: วิจัยพฤติกรรมผู้บริโภค / การวิเคราะห์ทางสถิติ"], doc: { label: "อ่านสารนิพนธ์ (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
+      { period: "2026", kind: 'work', place: "BBDO · กรุงเทพฯ", logo: BBDO, role: "นักศึกษาฝึกงาน Strategic Planning", points: ["ลูกค้าหลัก: Suntory PepsiCo / Honda / Bangkok Bank", "งาน: โฟกัสกรุ๊ป / Social Listening / วิเคราะห์คู่แข่ง / กลยุทธ์สำหรับงานพิตช์"] },
     ],
   },
   zh: {
     title: "履歷",
     entries: [
-      { period: "2020 – 2024", place: "University of Illinois Chicago · 芝加哥", logo: UIC, role: "心理學學士", points: ["研究助理 · 分析 350 名參與者的研究數據", "另外：學生組織理事（內容及社交媒體）／校園營運助理"] },
-      { period: "2021", place: "Leo Burnett · 香港", logo: LEO, role: "策略企劃實習生", points: ["主要客戶：AXA", "工作：競爭對手分析／定量研究／消費者洞察"] },
-      { period: "2025 – 2026", place: "朱拉隆功大學 · 曼谷", logo: CHULA, role: "策略傳播管理碩士", points: ["獨立研究：是甚麼驅使泰國消費者購買功能性飲品", "工作：消費者行為研究／統計分析"], doc: { label: "閱讀獨立研究 (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
-      { period: "2026", place: "BBDO · 曼谷", logo: BBDO, role: "策略企劃實習生", points: ["主要客戶：Suntory PepsiCo／Honda／Bangkok Bank", "工作：焦點小組／社交聆聽／競爭對手分析／比稿策略"] },
+      { period: "2020 – 2024", kind: 'edu', place: "University of Illinois Chicago · 芝加哥", logo: UIC, role: "心理學學士", points: ["研究助理 · 分析 350 名參與者的研究數據", "另外：學生組織理事（內容及社交媒體）／校園營運助理"] },
+      { period: "2021", kind: 'work', place: "Leo Burnett · 香港", logo: LEO, role: "策略企劃實習生", points: ["主要客戶：AXA", "工作：競爭對手分析／定量研究／消費者洞察"] },
+      { period: "2025 – 2026", kind: 'edu', place: "朱拉隆功大學 · 曼谷", logo: CHULA, role: "策略傳播管理碩士", points: ["獨立研究：是甚麼驅使泰國消費者購買功能性飲品", "工作：消費者行為研究／統計分析"], doc: { label: "閱讀獨立研究 (PDF)", href: `${import.meta.env.BASE_URL}files/Jetrin_Michael_Wong_Independent_Study.pdf` } },
+      { period: "2026", kind: 'work', place: "BBDO · 曼谷", logo: BBDO, role: "策略企劃實習生", points: ["主要客戶：Suntory PepsiCo／Honda／Bangkok Bank", "工作：焦點小組／社交聆聽／競爭對手分析／比稿策略"] },
     ],
   },
 }
@@ -126,7 +133,7 @@ function Group({ group }: { group: ResumeGroup }) {
   )
 }
 
-function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
+function Entry({ entry, index, lang }: { entry: ResumeEntry; index: number; lang: Lang }) {
   return (
     <motion.div
       className="tl-entry"
@@ -144,6 +151,7 @@ function Entry({ entry, index }: { entry: ResumeEntry; index: number }) {
       <div className="tl-body">
         <motion.div className="tl-period" variants={itemV}>
           {entry.period}
+          {entry.kind && <span className={`tl-kind tl-kind-${entry.kind}`}>{KIND[lang][entry.kind]}</span>}
         </motion.div>
         <motion.div className="tl-head" variants={itemV}>
           {entry.logo && (
@@ -191,7 +199,7 @@ export default function Resume({ lang }: { lang: Lang }) {
       </motion.h2>
       <div className="timeline">
         {data.entries.map((e, i) => (
-          <Entry key={i} entry={e} index={i} />
+          <Entry key={i} entry={e} index={i} lang={lang} />
         ))}
       </div>
     </section>

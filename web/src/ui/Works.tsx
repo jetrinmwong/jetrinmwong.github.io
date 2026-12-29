@@ -3,7 +3,7 @@ import { motion, AnimatePresence, useScroll, useTransform } from 'framer-motion'
 import ReactMarkdown from 'react-markdown'
 import remarkGfm from 'remark-gfm'
 import rehypeRaw from 'rehype-raw'
-import { WORKS, SECTION_COVERS, type WorkListItem, type WorkSection, type WorksLang } from '../data/works'
+import { WORKS, SECTION_COVERS, BRAND_LOGOS, type WorkListItem, type WorkSection, type WorksLang } from '../data/works'
 import { getWorkDoc } from '../data/workDocs'
 import type { Lang } from '../i18n'
 
@@ -51,7 +51,7 @@ function SectionCard({
         <h3 className="wk-card-title">{section.title}</h3>
         <span className="wk-card-tagline">{section.tagline}</span>
       </div>
-      <div className="wk-card-cover">
+      {!section.groups && <div className="wk-card-cover">
         {cover && !coverError ? (
           <img src={cover} alt="" onError={() => setCoverError(true)} />
         ) : (
@@ -59,7 +59,7 @@ function SectionCard({
             <span className="wk-card-cover-no">{section.no}</span>
           </div>
         )}
-      </div>
+      </div>}
       <SectionWorks section={section} data={data} onOpen={onOpen} />
     </div>
   )
@@ -93,6 +93,11 @@ function SectionWorks({
             <ul className="wk-list">
               {g.items.map((it, i) => (
                 <li key={i} className="wk-line wk-line-static">
+                  {BRAND_LOGOS[it] && (
+                    <span className="wk-brand-chip">
+                      <img src={`${import.meta.env.BASE_URL}images/logos/${BRAND_LOGOS[it]}.png`} alt="" loading="lazy" />
+                    </span>
+                  )}
                   <span className="wk-line-name">{it}</span>
                 </li>
               ))}
